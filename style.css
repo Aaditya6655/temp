@@ -323,3 +323,23 @@ textarea {
     justify-content: space-between;
     gap: 40px;
 }
+
+
+
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+        /* bigger readable text */
+        padding: 10px;
+    }
+
+    img {
+        width: 100%;
+        /* fit images in phone */
+        height: auto;
+    }
+
+    .container {
+        width: 100%;
+    }
+}
